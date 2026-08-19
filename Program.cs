@@ -4,17 +4,8 @@
     sampleCount: 100_000
 );
 
-List<double> samples = simulation.Run();
+SimulationResult result = simulation.Run();
 
-Console.WriteLine($"Number of samples: {samples.Count}");
-
-double sum = 0;
-
-foreach (double sample in samples)
-{
-    sum += sample;
-}
-
-double mean = sum / samples.Count;
-
-Console.WriteLine($"Mean: {mean}");
+Console.WriteLine($" Mean: {result.Mean}");
+Console.WriteLine($"Minimum: {result.Minimum}");
+Console.WriteLine($"Maximum: {result.Maximum}");

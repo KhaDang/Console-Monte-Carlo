@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MonteCarlo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1fad921282a297c2745ddb8467f658c32c77b52c")]
 [assembly: System.Reflection.AssemblyProductAttribute("MonteCarlo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MonteCarlo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

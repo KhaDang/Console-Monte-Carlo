@@ -32,7 +32,7 @@ public class Simulation
         _sampleCount = sampleCount;
     }
 
-    public List<double> Run()
+    public SimulationResult Run()
     {
         double lowerLimit = _nominal - _tolerance;
         double upperLimit = _nominal + _tolerance;
@@ -55,7 +55,7 @@ public class Simulation
 
         return new SimulationResult(
             samples: samples,
-            mean: mean,
+            mean,
             minimum: samples.Min(),
             maximum: samples.Max()
         );
