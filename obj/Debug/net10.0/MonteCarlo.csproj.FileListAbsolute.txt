@@ -1,0 +1,14 @@
+C:\MonteCarlo\bin\Debug\net10.0\MonteCarlo.exe
+C:\MonteCarlo\bin\Debug\net10.0\MonteCarlo.deps.json
+C:\MonteCarlo\bin\Debug\net10.0\MonteCarlo.runtimeconfig.json
+C:\MonteCarlo\bin\Debug\net10.0\MonteCarlo.dll
+C:\MonteCarlo\bin\Debug\net10.0\MonteCarlo.pdb
+C:\MonteCarlo\obj\Debug\net10.0\MonteCarlo.GeneratedMSBuildEditorConfig.editorconfig
+C:\MonteCarlo\obj\Debug\net10.0\MonteCarlo.AssemblyInfoInputs.cache
+C:\MonteCarlo\obj\Debug\net10.0\MonteCarlo.AssemblyInfo.cs
+C:\MonteCarlo\obj\Debug\net10.0\MonteCarlo.csproj.CoreCompileInputs.cache
+C:\MonteCarlo\obj\Debug\net10.0\MonteCarlo.dll
+C:\MonteCarlo\obj\Debug\net10.0\refint\MonteCarlo.dll
+C:\MonteCarlo\obj\Debug\net10.0\MonteCarlo.pdb
+C:\MonteCarlo\obj\Debug\net10.0\MonteCarlo.genruntimeconfig.cache
+C:\MonteCarlo\obj\Debug\net10.0\ref\MonteCarlo.dll
