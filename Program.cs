@@ -5,7 +5,8 @@
 );
 
 SimulationResult result = simulation.Run();
-
-Console.WriteLine($" Mean: {result.Mean}");
-Console.WriteLine($"Minimum: {result.Minimum}");
+Console.WriteLine($"Number of samples: {result.Samples.Count}");
+Console.WriteLine($"Mean: {result.Mean}");
 Console.WriteLine($"Maximum: {result.Maximum}");
+Console.WriteLine($"Minimum: {result.Minimum}");
+Console.WriteLine($"Standard Deviation: {result.StandardDeviation}");
